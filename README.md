@@ -16,7 +16,7 @@ A choice-driven narrative game built around scope, evidence and revision. The pu
 
 - Four-case English demo · Windows, macOS and Linux browser build · free
 - [Play the free demo on itch.io](https://stewardship-studio.itch.io/the-adjudicator)
-- ICS game hub: <https://ics-studies.org/en/games>
+- ICS game portfolio: <https://github.com/ics-studies/stewardship-studio>
 
 ## Release boundary
 
