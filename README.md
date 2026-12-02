@@ -1,8 +1,8 @@
 # The Adjudicator
 
-**Status:** Free four-case demo available  
-**Genre:** Sci-fi courtroom narrative  
-**Studio:** Stewardship Studio / 看护者工作室
+- **Status:** Free four-case demo available
+- **Genre:** Sci-fi courtroom narrative
+- **Studio:** Stewardship Studio / 看护者工作室
 
 ![The Adjudicator gameplay](assets/screenshot-01.png)
 
